@@ -79,12 +79,16 @@ jobs:
       - name: Версии файлов для сброса кэша
         run: python scripts/stamp_assets.py
 
+      # Копия на GitHub Pages — запасная; её сбой не должен мешать выкладке на основной хостинг
       - uses: actions/configure-pages@v5
+        continue-on-error: true
       - uses: actions/upload-pages-artifact@v3
+        continue-on-error: true
         with:
           path: .
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
 
       # Основной хостинг — AIRNET (cPanel, Ташкент). Выкладываются только изменившиеся файлы.
       # Шаг пропускается, пока в Settings → Secrets нет FTP_SERVER / FTP_USERNAME / FTP_PASSWORD.
