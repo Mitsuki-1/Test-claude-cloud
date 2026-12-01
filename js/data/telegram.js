@@ -2728,6 +2728,13 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5051.720.mp4",
+  "post": "https://t.me/Caramelluz/5051",
+  "date": "2026-12-01",
+  "text": "Заходите в наш магазин и выбирайте любимые образы уже сегодня! 🛍\n\n📍 Адрес: Яккасарайский район, улица Нукус, дом 15Б\n🕐 с 10:00 до 20:00\n\n📍Адрес магазина: Алмазарский район, массив Себзар \n✔️Ориентир: Себзар корзинка\n🕐 с ",
+  "poster": ""
+ },
+ {
   "src": "assets/reels/5049.720.mp4",
   "post": "https://t.me/Caramelluz/5049",
   "date": "2026-11-29",
@@ -2768,13 +2775,6 @@ window.TG_REELS = [
   "date": "2026-11-22",
   "text": "📍Адрес магазина: Алмазарский район, массив Себзар \n✔️Ориентир: Себзар корзинка\n🕐 с 9:00 до 21:00\n\n📲 Для заказов и консультаций — пишите в Direct @Caramell_Uzbekistan",
   "poster": ""
- },
- {
-  "src": "assets/reels/4935.720.mp4",
-  "post": "https://t.me/Caramelluz/4935",
-  "date": "2026-11-19",
-  "text": "Siz kutgan issiq kombinezonlar🥰",
-  "poster": "assets/tg/f_4935_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
