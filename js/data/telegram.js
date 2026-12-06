@@ -1,6 +1,18 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/5060_v0.jpg",
+  "post": "https://t.me/Caramelluz/5060",
+  "date": "2026-12-06",
+  "text": "🎀 Нежный комплект-тройка для маленьких модниц!\n\nСтильный и красивый образ для девочек, в котором каждая деталь гармонично дополняет друг друга. Отличный вариант для повседневных прогулок и особенных моментов. 🤍\n\n📏 Размеры: 1, 2, 3, 4 года\n💰 Цена: 490 000 сум\n\n📩 Для заказа пишите в Direct!\nCaramell — любовь в каждой детали! ❤️",
+  "prices": [
+   490000
+  ],
+  "kind": "thumb",
+  "score": 0,
+  "kids": false
+ },
+ {
   "src": "assets/tg/f_5054_0.jpg",
   "post": "https://t.me/Caramelluz/5054",
   "date": "2026-12-02",
@@ -1070,18 +1082,6 @@ window.TG_PHOTOS = [
  {
   "src": "assets/tg/4825_v0.jpg",
   "post": "https://t.me/Caramelluz/4825",
-  "date": "2026-10-05",
-  "text": "Комбинезон 🍁\nРазмеры: 56-62, 62-68, 68-74\nЦена: 290 000сум",
-  "prices": [
-   290000
-  ],
-  "kind": "thumb",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/4824_v0.jpg",
-  "post": "https://t.me/Caramelluz/4824",
   "date": "2026-10-05",
   "text": "Комбинезон 🍁\nРазмеры: 56-62, 62-68, 68-74\nЦена: 290 000сум",
   "prices": [
