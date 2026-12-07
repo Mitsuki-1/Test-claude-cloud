@@ -1,6 +1,36 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/5062_0.jpg",
+  "post": "https://t.me/Caramelluz/5062",
+  "date": "2026-12-07",
+  "text": "🎁 Теперь новогодние подарки в Caramell можно приобрести в таких красивых праздничных пакетах! ✨\n\nДарите близким не только подарки, но и особенное настроение! 🤍",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5061_0.jpg",
+  "post": "https://t.me/Caramelluz/5061",
+  "date": "2026-12-07",
+  "text": "🎄 Праздничные образы для девочек к новогодней фотосессии! ✨\n\nСоздавайте красивые и незабываемые моменты вместе с Caramell! 🤍\n\nПусть ваши новогодние фотографии будут особенно волшебными! 🎀",
+  "prices": [],
+  "kind": "frame",
+  "score": 41.1,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5061_1.jpg",
+  "post": "https://t.me/Caramelluz/5061",
+  "date": "2026-12-07",
+  "text": "🎄 Праздничные образы для девочек к новогодней фотосессии! ✨\n\nСоздавайте красивые и незабываемые моменты вместе с Caramell! 🤍\n\nПусть ваши новогодние фотографии будут особенно волшебными! 🎀",
+  "prices": [],
+  "kind": "frame",
+  "score": 24.4,
+  "kids": false
+ },
+ {
   "src": "assets/tg/5060_v0.jpg",
   "post": "https://t.me/Caramelluz/5060",
   "date": "2026-12-06",
@@ -351,18 +381,6 @@ window.TG_PHOTOS = [
   "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  300.000 сум\nАртикль: USB3247\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
   "prices": [
    300000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5020_0.jpg",
-  "post": "https://t.me/Caramelluz/5020",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  310.000 сум\nАртикль: USB3257\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   310000
   ],
   "kind": "photo",
   "score": 0,
@@ -2728,6 +2746,13 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5061.720.mp4",
+  "post": "https://t.me/Caramelluz/5061",
+  "date": "2026-12-07",
+  "text": "🎄 Праздничные образы для девочек к новогодней фотосессии! ✨\n\nСоздавайте красивые и незабываемые моменты вместе с Caramell! 🤍\n\nПусть ваши новогодние фотографии будут особенно волшебными! 🎀",
+  "poster": "assets/tg/f_5061_0.jpg"
+ },
+ {
   "src": "assets/reels/5058.720.mp4",
   "post": "https://t.me/Caramelluz/5058",
   "date": "2026-12-05",
@@ -2768,13 +2793,6 @@ window.TG_REELS = [
   "date": "2026-11-28",
   "text": "Комбинезоны для холодных дней, созданные с любовью и заботой о вашем малыше🤗",
   "poster": "assets/tg/f_5048_0.jpg"
- },
- {
-  "src": "assets/reels/5047.720.mp4",
-  "post": "https://t.me/Caramelluz/5047",
-  "date": "2026-11-26",
-  "text": "Акция действует только в филиале Caramell Sebzar.",
-  "poster": "assets/tg/f_5047_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
