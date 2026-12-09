@@ -1,6 +1,16 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/5067_0.jpg",
+  "post": "https://t.me/Caramelluz/5067",
+  "date": "2026-12-09",
+  "text": "Прекрасный выбор для фотосессии! 📸😍",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
   "src": "assets/tg/5062_0.jpg",
   "post": "https://t.me/Caramelluz/5062",
   "date": "2026-12-07",
@@ -367,18 +377,6 @@ window.TG_PHOTOS = [
   "post": "https://t.me/Caramelluz/5022",
   "date": "2026-11-23",
   "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  300.000 сум\nАртикль: USB2765\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   300000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5021_0.jpg",
-  "post": "https://t.me/Caramelluz/5021",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  300.000 сум\nАртикль: USB3247\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
   "prices": [
    300000
   ],
