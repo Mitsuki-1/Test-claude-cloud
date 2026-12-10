@@ -1,6 +1,26 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/f_5069_0.jpg",
+  "post": "https://t.me/Caramelluz/5069",
+  "date": "2026-12-10",
+  "text": "Caramell with love ♥️",
+  "prices": [],
+  "kind": "frame",
+  "score": 5.3,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5069_1.jpg",
+  "post": "https://t.me/Caramelluz/5069",
+  "date": "2026-12-10",
+  "text": "Caramell with love ♥️",
+  "prices": [],
+  "kind": "frame",
+  "score": -0.2,
+  "kids": false
+ },
+ {
   "src": "assets/tg/5067_0.jpg",
   "post": "https://t.me/Caramelluz/5067",
   "date": "2026-12-09",
@@ -2744,6 +2764,20 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5070.720.mp4",
+  "post": "https://t.me/Caramelluz/5070",
+  "date": "2026-12-10",
+  "text": "❄️ Зимние комбинезоны от бренда Leoking!\n\nТёплые и уютные комбинезоны, созданные брендом Leoking для комфорта и защиты вашего малыша в холодные зимние дни. 🤍\n\n📏 Размеры: 9–12,12-18,18-24 месяцев\n💰 Цена: 740 000 сум\n\n📩 Дл",
+  "poster": ""
+ },
+ {
+  "src": "assets/reels/5069.720.mp4",
+  "post": "https://t.me/Caramelluz/5069",
+  "date": "2026-12-10",
+  "text": "Caramell with love ♥️",
+  "poster": "assets/tg/f_5069_0.jpg"
+ },
+ {
   "src": "assets/reels/5061.720.mp4",
   "post": "https://t.me/Caramelluz/5061",
   "date": "2026-12-07",
@@ -2777,20 +2811,6 @@ window.TG_REELS = [
   "date": "2026-12-01",
   "text": "Заходите в наш магазин и выбирайте любимые образы уже сегодня! 🛍\n\n📍 Адрес: Яккасарайский район, улица Нукус, дом 15Б\n🕐 с 10:00 до 20:00\n\n📍Адрес магазина: Алмазарский район, массив Себзар \n✔️Ориентир: Себзар корзинка\n🕐 с ",
   "poster": ""
- },
- {
-  "src": "assets/reels/5049.720.mp4",
-  "post": "https://t.me/Caramelluz/5049",
-  "date": "2026-11-29",
-  "text": "Заходите в наш магазин и выбирайте любимые образы уже сегодня! 🛍\n\n📍 Адрес: Яккасарайский район, улица Нукус, дом 15Б\n🕐 с 10:00 до 20:00\n\n📍Адрес магазина: Алмазарский район, массив Себзар \n✔️Ориентир: Себзар корзинка\n🕐 с ",
-  "poster": ""
- },
- {
-  "src": "assets/reels/5048.720.mp4",
-  "post": "https://t.me/Caramelluz/5048",
-  "date": "2026-11-28",
-  "text": "Комбинезоны для холодных дней, созданные с любовью и заботой о вашем малыше🤗",
-  "poster": "assets/tg/f_5048_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
