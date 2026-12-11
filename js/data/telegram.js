@@ -1,6 +1,26 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/f_5073_0.jpg",
+  "post": "https://t.me/Caramelluz/5073",
+  "date": "2026-12-11",
+  "text": "Прекрасные платья для девочек — отличный подарок! 🎁",
+  "prices": [],
+  "kind": "frame",
+  "score": 31.8,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5073_1.jpg",
+  "post": "https://t.me/Caramelluz/5073",
+  "date": "2026-12-11",
+  "text": "Прекрасные платья для девочек — отличный подарок! 🎁",
+  "prices": [],
+  "kind": "frame",
+  "score": 28.0,
+  "kids": false
+ },
+ {
   "src": "assets/tg/f_5069_0.jpg",
   "post": "https://t.me/Caramelluz/5069",
   "date": "2026-12-10",
@@ -1229,16 +1249,6 @@ window.TG_PHOTOS = [
   "prices": [],
   "kind": "frame",
   "score": -2.9,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4798_0.jpg",
-  "post": "https://t.me/Caramelluz/4798",
-  "date": "2026-09-24",
-  "text": "",
-  "prices": [],
-  "kind": "frame",
-  "score": 8.1,
   "kids": false
  },
  {
@@ -2764,6 +2774,13 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5073.720.mp4",
+  "post": "https://t.me/Caramelluz/5073",
+  "date": "2026-12-11",
+  "text": "Прекрасные платья для девочек — отличный подарок! 🎁",
+  "poster": "assets/tg/f_5073_0.jpg"
+ },
+ {
   "src": "assets/reels/5070.720.mp4",
   "post": "https://t.me/Caramelluz/5070",
   "date": "2026-12-10",
@@ -2804,13 +2821,6 @@ window.TG_REELS = [
   "date": "2026-12-02",
   "text": "",
   "poster": "assets/tg/f_5053_0.jpg"
- },
- {
-  "src": "assets/reels/5051.720.mp4",
-  "post": "https://t.me/Caramelluz/5051",
-  "date": "2026-12-01",
-  "text": "Заходите в наш магазин и выбирайте любимые образы уже сегодня! 🛍\n\n📍 Адрес: Яккасарайский район, улица Нукус, дом 15Б\n🕐 с 10:00 до 20:00\n\n📍Адрес магазина: Алмазарский район, массив Себзар \n✔️Ориентир: Себзар корзинка\n🕐 с ",
-  "poster": ""
  }
 ];
 window.TG_COLLECTION = {
