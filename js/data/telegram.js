@@ -2774,6 +2774,13 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5074.720.mp4",
+  "post": "https://t.me/Caramelluz/5074",
+  "date": "2026-12-12",
+  "text": "Заходите в наш магазин и выбирайте любимые образы уже сегодня! 🛍\n\n📍 Адрес: Яккасарайский район, улица Нукус, дом 15Б\n🕐 с 10:00 до 20:00\n\n📍Адрес магазина: Алмазарский район, массив Себзар \n✔️Ориентир: Себзар корзинка\n🕐 с ",
+  "poster": ""
+ },
+ {
   "src": "assets/reels/5073.720.mp4",
   "post": "https://t.me/Caramelluz/5073",
   "date": "2026-12-11",
@@ -2814,13 +2821,6 @@ window.TG_REELS = [
   "date": "2026-12-02",
   "text": "✨ Top outfits — стильные и очаровательные образы для ваших малышей!\n\nВ каждой детали — нежность, комфорт и особый стиль. 🤍\n\nВыбирайте любимые образы для своих малышей вместе с Caramell! 🧸\n\n📩 Для заказа пишите в Direct.",
   "poster": "assets/tg/f_5054_0.jpg"
- },
- {
-  "src": "assets/reels/5053.720.mp4",
-  "post": "https://t.me/Caramelluz/5053",
-  "date": "2026-12-02",
-  "text": "",
-  "poster": "assets/tg/f_5053_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
