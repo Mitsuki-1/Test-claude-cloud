@@ -1,6 +1,26 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/f_5076_0.jpg",
+  "post": "https://t.me/Caramelluz/5076",
+  "date": "2026-12-12",
+  "text": "Вместе знакомимся с новой коллекцией U.S. Polo Assn.! 🤍\n\nДля ваших малышей — множество стильных новинок! 😍 Красивые комплекты для мальчиков и девочек, актуальные модели и продуманные детали.\n\nСтиль, комфорт и качество — всё это в новой коллекции U.S. Polo Assn.!\n\nПриходите выбирать любимые новинки в Caramell! ❤️",
+  "prices": [],
+  "kind": "frame",
+  "score": -2.6,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5076_1.jpg",
+  "post": "https://t.me/Caramelluz/5076",
+  "date": "2026-12-12",
+  "text": "Вместе знакомимся с новой коллекцией U.S. Polo Assn.! 🤍\n\nДля ваших малышей — множество стильных новинок! 😍 Красивые комплекты для мальчиков и девочек, актуальные модели и продуманные детали.\n\nСтиль, комфорт и качество — всё это в новой коллекции U.S. Polo Assn.!\n\nПриходите выбирать любимые новинки в Caramell! ❤️",
+  "prices": [],
+  "kind": "frame",
+  "score": -6.9,
+  "kids": false
+ },
+ {
   "src": "assets/tg/f_5073_0.jpg",
   "post": "https://t.me/Caramelluz/5073",
   "date": "2026-12-11",
@@ -1229,26 +1249,6 @@ window.TG_PHOTOS = [
   "prices": [],
   "kind": "frame",
   "score": -3.9,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4800_0.jpg",
-  "post": "https://t.me/Caramelluz/4800",
-  "date": "2026-09-26",
-  "text": "Biz Atelier Babbi showroomiga tashrif buyurdik 🤍 \n\nTashrifimizdan olgan taassurotlarimizni sizlar bilan bo‘lishmoqchimiz🥰\n\nBizni kuzatib boring!",
-  "prices": [],
-  "kind": "frame",
-  "score": 0.2,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4800_1.jpg",
-  "post": "https://t.me/Caramelluz/4800",
-  "date": "2026-09-26",
-  "text": "Biz Atelier Babbi showroomiga tashrif buyurdik 🤍 \n\nTashrifimizdan olgan taassurotlarimizni sizlar bilan bo‘lishmoqchimiz🥰\n\nBizni kuzatib boring!",
-  "prices": [],
-  "kind": "frame",
-  "score": -2.9,
   "kids": false
  },
  {
@@ -2774,6 +2774,13 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5076.720.mp4",
+  "post": "https://t.me/Caramelluz/5076",
+  "date": "2026-12-12",
+  "text": "Вместе знакомимся с новой коллекцией U.S. Polo Assn.! 🤍\n\nДля ваших малышей — множество стильных новинок! 😍 Красивые комплекты для мальчиков и девочек, актуальные модели и продуманные детали.\n\nСтиль, комфорт и качество — ",
+  "poster": "assets/tg/f_5076_0.jpg"
+ },
+ {
   "src": "assets/reels/5074.720.mp4",
   "post": "https://t.me/Caramelluz/5074",
   "date": "2026-12-12",
@@ -2814,20 +2821,13 @@ window.TG_REELS = [
   "date": "2026-12-05",
   "text": "🤍 Sizni Caramell’ning Chimgan Mall filialida kutib qolamiz!\n\nKichkintoylaringiz uchun mehr bilan tanlangan, sifatli va nafis kiyimlarimizni do‘konimizda kashf eting. 🧸\n\nYaqinlaringiz bilan tashrif buyuring, sizni mamnuni",
   "poster": ""
- },
- {
-  "src": "assets/reels/5054.720.mp4",
-  "post": "https://t.me/Caramelluz/5054",
-  "date": "2026-12-02",
-  "text": "✨ Top outfits — стильные и очаровательные образы для ваших малышей!\n\nВ каждой детали — нежность, комфорт и особый стиль. 🤍\n\nВыбирайте любимые образы для своих малышей вместе с Caramell! 🧸\n\n📩 Для заказа пишите в Direct.",
-  "poster": "assets/tg/f_5054_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
  "brand": "U.S. Polo",
- "post": "https://t.me/Caramelluz/5042",
- "date": "2026-11-23",
- "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  620.000 сум\nАртикль: USB3209\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
- "img": "assets/tg/5042_0.jpg",
- "video": ""
+ "post": "https://t.me/Caramelluz/5076",
+ "date": "2026-12-12",
+ "text": "Вместе знакомимся с новой коллекцией U.S. Polo Assn.! 🤍\n\nДля ваших малышей — множество стильных новинок! 😍 Красивые комплекты для мальчиков и девочек, актуальные модели и продуманные детали.\n\nСтиль, комфорт и качество — всё это в новой коллекции U.S. Polo Assn.!\n\nПриходите выбирать любимые новинки в",
+ "img": "assets/tg/f_5076_0.jpg",
+ "video": "assets/reels/c_5076.720.mp4"
 };
