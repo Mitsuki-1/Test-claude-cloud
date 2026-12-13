@@ -2774,6 +2774,34 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5081.720.mp4",
+  "post": "https://t.me/Caramelluz/5081",
+  "date": "2026-12-13",
+  "text": "Нежный набор от турецкого бренда Nipperland для маленьких принцесс! 🎀\n\nИдеальный образ для одного из самых трогательных моментов — первой встречи с миром и выписки из роддома.\n\nКаждая деталь набора продумана с любовью, ч",
+  "poster": ""
+ },
+ {
+  "src": "assets/reels/5080.720.mp4",
+  "post": "https://t.me/Caramelluz/5080",
+  "date": "2026-12-13",
+  "text": "Нежный набор от турецкого бренда Nipperland для маленьких принцесс! 🎀\n\nИдеальный образ для одного из самых трогательных моментов — первой встречи с миром и выписки из роддома.\n\nКаждая деталь набора продумана с любовью, ч",
+  "poster": ""
+ },
+ {
+  "src": "assets/reels/5078.720.mp4",
+  "post": "https://t.me/Caramelluz/5078",
+  "date": "2026-12-13",
+  "text": "Нежный набор от турецкого бренда Nipperland для маленьких принцесс! 🎀\n\nИдеальный образ для одного из самых трогательных моментов — первой встречи с миром и выписки из роддома.\n\nКаждая деталь набора продумана с любовью, ч",
+  "poster": ""
+ },
+ {
+  "src": "assets/reels/5077.720.mp4",
+  "post": "https://t.me/Caramelluz/5077",
+  "date": "2026-12-13",
+  "text": "Нежный набор от турецкого бренда Nipperland для маленьких принцесс! 🎀",
+  "poster": ""
+ },
+ {
   "src": "assets/reels/5076.720.mp4",
   "post": "https://t.me/Caramelluz/5076",
   "date": "2026-12-12",
@@ -2784,7 +2812,7 @@ window.TG_REELS = [
   "src": "assets/reels/5074.720.mp4",
   "post": "https://t.me/Caramelluz/5074",
   "date": "2026-12-12",
-  "text": "Заходите в наш магазин и выбирайте любимые образы уже сегодня! 🛍\n\n📍 Адрес: Яккасарайский район, улица Нукус, дом 15Б\n🕐 с 10:00 до 20:00\n\n📍Адрес магазина: Алмазарский район, массив Себзар \n✔️Ориентир: Себзар корзинка\n🕐 с ",
+  "text": "Заходите в наш магазин и выбирайте любимые образы уже сегодня! 🛍\n\n📍 Адрес: Яккасарайский район, улица Нукус, дом 15Б\n🕐 с 10:00 до 20:00\n\n📍Адрес: ТРЦ Chimgan,\nМирзо-Улугбекский район, улица Темура Малика, дом 3А, г. Ташке",
   "poster": ""
  },
  {
@@ -2793,34 +2821,6 @@ window.TG_REELS = [
   "date": "2026-12-11",
   "text": "Прекрасные платья для девочек — отличный подарок! 🎁",
   "poster": "assets/tg/f_5073_0.jpg"
- },
- {
-  "src": "assets/reels/5070.720.mp4",
-  "post": "https://t.me/Caramelluz/5070",
-  "date": "2026-12-10",
-  "text": "❄️ Зимние комбинезоны от бренда Leoking!\n\nТёплые и уютные комбинезоны, созданные брендом Leoking для комфорта и защиты вашего малыша в холодные зимние дни. 🤍\n\n📏 Размеры: 9–12,12-18,18-24 месяцев\n💰 Цена: 740 000 сум\n\n📩 Дл",
-  "poster": ""
- },
- {
-  "src": "assets/reels/5069.720.mp4",
-  "post": "https://t.me/Caramelluz/5069",
-  "date": "2026-12-10",
-  "text": "Caramell with love ♥️",
-  "poster": "assets/tg/f_5069_0.jpg"
- },
- {
-  "src": "assets/reels/5061.720.mp4",
-  "post": "https://t.me/Caramelluz/5061",
-  "date": "2026-12-07",
-  "text": "🎄 Праздничные образы для девочек к новогодней фотосессии! ✨\n\nСоздавайте красивые и незабываемые моменты вместе с Caramell! 🤍\n\nПусть ваши новогодние фотографии будут особенно волшебными! 🎀",
-  "poster": "assets/tg/f_5061_0.jpg"
- },
- {
-  "src": "assets/reels/5058.720.mp4",
-  "post": "https://t.me/Caramelluz/5058",
-  "date": "2026-12-05",
-  "text": "🤍 Sizni Caramell’ning Chimgan Mall filialida kutib qolamiz!\n\nKichkintoylaringiz uchun mehr bilan tanlangan, sifatli va nafis kiyimlarimizni do‘konimizda kashf eting. 🧸\n\nYaqinlaringiz bilan tashrif buyuring, sizni mamnuni",
-  "poster": ""
  }
 ];
 window.TG_COLLECTION = {
