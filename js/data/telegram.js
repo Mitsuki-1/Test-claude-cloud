@@ -1,6 +1,54 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/5086_v0.jpg",
+  "post": "https://t.me/Caramelluz/5086",
+  "date": "2026-12-14",
+  "text": "Комбинезон ☺️\nРазмеры: 50-56, 56-62, 62-68, 68-74\nЦена: 240 000 сум",
+  "prices": [
+   240000
+  ],
+  "kind": "thumb",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5085_v0.jpg",
+  "post": "https://t.me/Caramelluz/5085",
+  "date": "2026-12-14",
+  "text": "Комбинезон ☺️\nРазмеры: 50-56, 56-62, 62-68, 68-74\nЦена: 240 000 сум",
+  "prices": [
+   240000
+  ],
+  "kind": "thumb",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5084_v0.jpg",
+  "post": "https://t.me/Caramelluz/5084",
+  "date": "2026-12-14",
+  "text": "Комплект🥰\nЦена: 360 000 сум \nРазмеры: 2, 3 и 4 года.",
+  "prices": [
+   360000
+  ],
+  "kind": "thumb",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5083_v0.jpg",
+  "post": "https://t.me/Caramelluz/5083",
+  "date": "2026-12-14",
+  "text": "Стильные и удобные комплекты с начёсом подарят тепло и комфорт в прохладные дни ❄️\n\nЦена: 360 000 сум \nРазмеры: 2, 3 и 4 года.",
+  "prices": [
+   360000
+  ],
+  "kind": "thumb",
+  "score": 0,
+  "kids": false
+ },
+ {
   "src": "assets/tg/f_5076_0.jpg",
   "post": "https://t.me/Caramelluz/5076",
   "date": "2026-12-12",
@@ -989,18 +1037,6 @@ window.TG_PHOTOS = [
   "kids": false
  },
  {
-  "src": "assets/tg/4843_v0.jpg",
-  "post": "https://t.me/Caramelluz/4843",
-  "date": "2026-10-08",
-  "text": "Двойка😊\nРазмеры: 68-74, 74-80, 80-86,86-92\nЦена: 280 000 сум",
-  "prices": [
-   280000
-  ],
-  "kind": "thumb",
-  "score": 0,
-  "kids": false
- },
- {
   "src": "assets/tg/f_4842_0.jpg",
   "post": "https://t.me/Caramelluz/4842",
   "date": "2026-10-07",
@@ -1022,18 +1058,6 @@ window.TG_PHOTOS = [
   ],
   "kind": "frame",
   "score": -15.8,
-  "kids": false
- },
- {
-  "src": "assets/tg/4842_v0.jpg",
-  "post": "https://t.me/Caramelluz/4842",
-  "date": "2026-10-07",
-  "text": "Комбинезон \nРазмеры: 56-62, 62-68, 68-74\nЦена: 480 000сум",
-  "prices": [
-   480000
-  ],
-  "kind": "thumb",
-  "score": 0,
   "kids": false
  },
  {
@@ -1060,19 +1084,6 @@ window.TG_PHOTOS = [
   ],
   "kind": "frame",
   "score": -22.5,
-  "kids": false
- },
- {
-  "src": "assets/tg/4841_v0.jpg",
-  "post": "https://t.me/Caramelluz/4841",
-  "date": "2026-10-07",
-  "text": "Нежный и тёплый комплект для выписки из роддома ♥️\n\nВязаный плед — 395 000 сум\nКомплект: вязаный комбинезон, базовый комбинезон(или боди) и шапочка\nЦена:  460 000 сум\n Размер: 0–1 месяц\n\nДля заказа и подробной информации пишите в Direct 📩\nДоставка по всему Узбекистану 🚚",
-  "prices": [
-   395000,
-   460000
-  ],
-  "kind": "thumb",
-  "score": 0,
   "kids": false
  },
  {
@@ -1153,18 +1164,6 @@ window.TG_PHOTOS = [
   "prices": [],
   "kind": "frame",
   "score": -12.2,
-  "kids": false
- },
- {
-  "src": "assets/tg/4825_v0.jpg",
-  "post": "https://t.me/Caramelluz/4825",
-  "date": "2026-10-05",
-  "text": "Комбинезон 🍁\nРазмеры: 56-62, 62-68, 68-74\nЦена: 290 000сум",
-  "prices": [
-   290000
-  ],
-  "kind": "thumb",
-  "score": 0,
   "kids": false
  },
  {
