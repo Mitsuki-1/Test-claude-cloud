@@ -1,6 +1,26 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/f_5100_0.jpg",
+  "post": "https://t.me/Caramelluz/5100",
+  "date": "2026-12-17",
+  "text": "MEGA ÇEGIRMALAR ❤️\n\nFaqat 18, 19 va 20-dekabr kunlari BARÇA mahsulotlarga 10% dan 40% gaça çegirmalar!",
+  "prices": [],
+  "kind": "frame",
+  "score": -1.3,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5100_1.jpg",
+  "post": "https://t.me/Caramelluz/5100",
+  "date": "2026-12-17",
+  "text": "MEGA ÇEGIRMALAR ❤️\n\nFaqat 18, 19 va 20-dekabr kunlari BARÇA mahsulotlarga 10% dan 40% gaça çegirmalar!",
+  "prices": [],
+  "kind": "frame",
+  "score": -7.3,
+  "kids": false
+ },
+ {
   "src": "assets/tg/5097_v0.jpg",
   "post": "https://t.me/Caramelluz/5097",
   "date": "2026-12-16",
@@ -1276,26 +1296,6 @@ window.TG_PHOTOS = [
   "prices": [],
   "kind": "frame",
   "score": -12.2,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4821_0.jpg",
-  "post": "https://t.me/Caramelluz/4821",
-  "date": "2026-10-03",
-  "text": "Стильную и комфортную одежду для осеннего сезона вы найдёте только в Caramell! 🍂\n\nЖдём вас во всех наших филиалах!🥰",
-  "prices": [],
-  "kind": "frame",
-  "score": -8.7,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4821_1.jpg",
-  "post": "https://t.me/Caramelluz/4821",
-  "date": "2026-10-03",
-  "text": "Стильную и комфортную одежду для осеннего сезона вы найдёте только в Caramell! 🍂\n\nЖдём вас во всех наших филиалах!🥰",
-  "prices": [],
-  "kind": "frame",
-  "score": -9.0,
   "kids": false
  },
  {
@@ -2821,6 +2821,13 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5100.720.mp4",
+  "post": "https://t.me/Caramelluz/5100",
+  "date": "2026-12-17",
+  "text": "MEGA ÇEGIRMALAR ❤️\n\nFaqat 18, 19 va 20-dekabr kunlari BARÇA mahsulotlarga 10% dan 40% gaça çegirmalar!",
+  "poster": "assets/tg/f_5100_0.jpg"
+ },
+ {
   "src": "assets/reels/5096.720.mp4",
   "post": "https://t.me/Caramelluz/5096",
   "date": "2026-12-16",
@@ -2861,13 +2868,6 @@ window.TG_REELS = [
   "date": "2026-12-14",
   "text": "Тёплые и уютные комбинезоны для холодных зимних дней! 🤍❄️\n\nКомфорт, тепло и свобода движений для вашего малыша. Выбирайте понравившуюся модель в Caramell!\n\n💰 Цена: 465 000 сум\n📏 Размеры: 56–62, 62–68, 68–74, 74–80\n\nДля з",
   "poster": "assets/tg/f_5088_0.jpg"
- },
- {
-  "src": "assets/reels/5087.720.mp4",
-  "post": "https://t.me/Caramelluz/5087",
-  "date": "2026-12-14",
-  "text": "Дорогие друзья, будем рады видеть вас в нашем магазине Caramell! 🤍\n\nПриходите за приятными покупками, выбирайте красивые образы для своих малышей и наслаждайтесь уютной атмосферой нашего магазина. 🥰\n\n📍 Мы находимся в ТРЦ",
-  "poster": ""
  }
 ];
 window.TG_COLLECTION = {
