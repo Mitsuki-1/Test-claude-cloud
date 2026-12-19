@@ -1,8 +1,10 @@
 name: BILLZ catalog (every 15 min)
 
-# Лёгкая частая синхронизация только каталога: без видео, кадров и GitHub Pages.
-# Полная сборка (pages.yml) по-прежнему раз в час. GitHub может пропускать плановые запуски,
-# поэтому расписание частое: даже с пропусками каталог обновляется намного чаще.
+# Каталог из BILLZ обновляется каждые 15 минут без перерывов.
+# GitHub запускает плановые задачи редко (раз в 4–6 часов), поэтому один запуск
+# работает ~5,5 часа: синхронизирует каталог каждые 15 минут, а в конце сам
+# запускает следующий круг. Плановый запуск ниже — подстраховка: если цепочка
+# оборвалась, он её перезапустит. Репозиторий публичный — минуты Actions бесплатны.
 on:
   schedule:
     - cron: "*/15 * * * *"
@@ -10,17 +12,17 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
+# Только один круг одновременно; следующий ждёт в очереди
 concurrency:
-  group: pages
+  group: billz
   cancel-in-progress: false
 
 jobs:
   billz:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    env:
-      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
 
@@ -28,35 +30,52 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Каталог из BILLZ
-        run: python scripts/sync_billz.py
+      - name: Каталог каждые 15 минут (~5,5 часа)
         env:
           BILLZ_SECRET_TOKEN: ${{ secrets.BILLZ_SECRET_TOKEN }}
           BILLZ_SHOP_IDS: ${{ vars.BILLZ_SHOP_IDS }}
-
-      - name: Изменился ли каталог
-        id: diff
-        run: |
-          if git diff --quiet -- js/data/billz.js; then echo "changed=0" >> "$GITHUB_OUTPUT"; echo "Каталог не изменился"; else echo "changed=1" >> "$GITHUB_OUTPUT"; fi
-
-      # Только один файл по FTPS — остальное (ролики, фото) выкладывает полная сборка
-      - name: Выложить каталог на хостинг AIRNET
-        if: steps.diff.outputs.changed == '1' && env.FTP_SERVER != ''
-        run: |
-          curl -sS --ssl-reqd --retry 3 --ftp-create-dirs -T js/data/billz.js \
-            -u "${{ secrets.FTP_USERNAME }}:${{ secrets.FTP_PASSWORD }}" \
-            "ftp://${{ secrets.FTP_SERVER }}/${{ vars.FTP_DIR }}js/data/billz.js"
-          echo "Каталог выложен"
-
-      - name: Сохранить каталог в ветку
-        if: steps.diff.outputs.changed == '1'
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USER: ${{ secrets.FTP_USERNAME }}
+          FTP_PASS: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ vars.FTP_DIR }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add js/data/billz.js
-          git commit -m "Каталог BILLZ [skip ci]"
-          for i in 1 2 3; do
-            if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
-            git rebase --abort 2>/dev/null || true; sleep 5
+          F=js/data/billz.js
+          strip() { sed 's/"synced_at":"[^"]*"//' "$1"; }
+
+          sync_once() {
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard "origin/$GITHUB_REF_NAME" || return 1
+            cp "$F" /tmp/old.js
+            python scripts/sync_billz.py || return 1
+            # synced_at меняется всегда — сравниваем только товары
+            if cmp -s <(strip /tmp/old.js) <(strip "$F"); then echo "Каталог не изменился"; return 0; fi
+            if [ -n "$FTP_SERVER" ]; then
+              curl -sS --ssl-reqd --retry 3 --ftp-create-dirs -T "$F" -u "$FTP_USER:$FTP_PASS" \
+                "ftp://$FTP_SERVER/${FTP_DIR}$F" || return 1
+              echo "Каталог выложен"
+            fi
+            git add "$F" && git commit -qm "Каталог BILLZ [skip ci]"
+            for i in 1 2 3; do
+              if git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"; then return 0; fi
+              git rebase --abort 2>/dev/null || true; sleep 5
+            done
+            echo "::warning::Не удалось сохранить каталог в ветку"
+          }
+
+          end=$(( $(date +%s) + 330*60 ))
+          while :; do
+            t0=$(date +%s)
+            echo "::group::$(date -u +%H:%M) UTC"
+            sync_once || echo "::warning::Синхронизация не удалась — повтор через 15 минут"
+            echo "::endgroup::"
+            next=$(( t0 + 900 ))
+            [ "$next" -ge "$end" ] && break
+            wait=$(( next - $(date +%s) )); [ "$wait" -gt 0 ] && sleep "$wait"
           done
-          echo "::warning::Не удалось сохранить каталог в ветку — сохранится при следующем запуске"
+
+      - name: Запустить следующий круг
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run billz.yml --ref "$GITHUB_REF_NAME" -R "$GITHUB_REPOSITORY"
