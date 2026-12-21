@@ -1,6 +1,42 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/f_5110_0.jpg",
+  "post": "https://t.me/Caramelluz/5110",
+  "date": "2026-12-21",
+  "text": "Стильные и удобные комплекты с начёсом подарят тепло и комфорт в прохладные дни ❄️\n\nЦена: 360 000 сум \nРазмеры: 2, 3 и 4 года.",
+  "prices": [
+   360000
+  ],
+  "kind": "frame",
+  "score": 32.0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5110_1.jpg",
+  "post": "https://t.me/Caramelluz/5110",
+  "date": "2026-12-21",
+  "text": "Стильные и удобные комплекты с начёсом подарят тепло и комфорт в прохладные дни ❄️\n\nЦена: 360 000 сум \nРазмеры: 2, 3 и 4 года.",
+  "prices": [
+   360000
+  ],
+  "kind": "frame",
+  "score": 28.3,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5110_v0.jpg",
+  "post": "https://t.me/Caramelluz/5110",
+  "date": "2026-12-21",
+  "text": "Стильные и удобные комплекты с начёсом подарят тепло и комфорт в прохладные дни ❄️\n\nЦена: 360 000 сум \nРазмеры: 2, 3 и 4 года.",
+  "prices": [
+   360000
+  ],
+  "kind": "thumb",
+  "score": 0,
+  "kids": false
+ },
+ {
   "src": "assets/tg/f_5104_0.jpg",
   "post": "https://t.me/Caramelluz/5104",
   "date": "2026-12-18",
@@ -1043,18 +1079,6 @@ window.TG_PHOTOS = [
   "kids": false
  },
  {
-  "src": "assets/tg/4882_v0.jpg",
-  "post": "https://t.me/Caramelluz/4882",
-  "date": "2026-10-20",
-  "text": "Нежный и уютный комплект для девочек ♥️\n\nВ комплект входят вязаный комбинезон с капюшоном и базовый комбинезон, который надевается под него ✨\n\n📏 Размеры: 0–1,1–3,3-6 \n💰 Цена комплекта: 560 000 сум\n\nДля заказа пишите в Direct 📩",
-  "prices": [
-   560000
-  ],
-  "kind": "thumb",
-  "score": 0,
-  "kids": false
- },
- {
   "src": "assets/tg/f_4881_0.jpg",
   "post": "https://t.me/Caramelluz/4881",
   "date": "2026-10-20",
@@ -1266,26 +1290,6 @@ window.TG_PHOTOS = [
   ],
   "kind": "frame",
   "score": -22.5,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4829_0.jpg",
-  "post": "https://t.me/Caramelluz/4829",
-  "date": "2026-10-06",
-  "text": "Конверт и шапочка, созданные для осенне-зимнего сезона, надёжно защищают малыша от холода и ветра🥰\n\nТепло, уют и нежность — всё для комфортных прогулок вашего малыша. 🧸❄️🍂",
-  "prices": [],
-  "kind": "frame",
-  "score": -12.1,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4829_1.jpg",
-  "post": "https://t.me/Caramelluz/4829",
-  "date": "2026-10-06",
-  "text": "Конверт и шапочка, созданные для осенне-зимнего сезона, надёжно защищают малыша от холода и ветра🥰\n\nТепло, уют и нежность — всё для комфортных прогулок вашего малыша. 🧸❄️🍂",
-  "prices": [],
-  "kind": "frame",
-  "score": -13.4,
   "kids": false
  },
  {
@@ -2811,6 +2815,13 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5110.720.mp4",
+  "post": "https://t.me/Caramelluz/5110",
+  "date": "2026-12-21",
+  "text": "Стильные и удобные комплекты с начёсом подарят тепло и комфорт в прохладные дни ❄️\n\nЦена: 360 000 сум \nРазмеры: 2, 3 и 4 года.",
+  "poster": "assets/tg/f_5110_0.jpg"
+ },
+ {
   "src": "assets/reels/5106.720.mp4",
   "post": "https://t.me/Caramelluz/5106",
   "date": "2026-12-18",
@@ -2851,13 +2862,6 @@ window.TG_REELS = [
   "date": "2026-12-16",
   "text": "Праздничные платья, в которых ваша девочка будет выглядеть по-особенному🥰♥️",
   "poster": "assets/tg/f_5096_0.jpg"
- },
- {
-  "src": "assets/reels/5095.720.mp4",
-  "post": "https://t.me/Caramelluz/5095",
-  "date": "2026-12-16",
-  "text": "Комбинезон ☺️\nРазмеры: 50-56, 56-62, 62-68, 68-74\nЦена: 240 000 сум",
-  "poster": "assets/tg/f_5095_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
