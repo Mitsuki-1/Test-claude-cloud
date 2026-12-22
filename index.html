@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Кликер</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Кликер</h1>
+  <div class="score"><span id="score">0</span> 🍪</div>
+  <div class="rate"><span id="cps">0</span> в сек · <span id="perClick">1</span> за клик</div>
+  <button id="big" aria-label="Кликнуть">🍪</button>
+  <div class="shop">
+    <button class="up" id="buyAuto">
+      <b>Авто-кликер</b><small>+1 в сек · есть: <span id="autoCount">0</span></small>
+      <span class="price"><span id="autoPrice">15</span> 🍪</span>
+    </button>
+    <button class="up" id="buyMult">
+      <b>Сила клика</b><small>+1 за клик · уровень: <span id="multCount">0</span></small>
+      <span class="price"><span id="multPrice">50</span> 🍪</span>
+    </button>
+  </div>
+  <button id="reset">Сбросить прогресс</button>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
