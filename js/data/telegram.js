@@ -1,6 +1,70 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/5115_v0.jpg",
+  "post": "https://t.me/Caramelluz/5115",
+  "date": "2026-12-22",
+  "text": "Двойка♥️\nРазмеры: 62-68, 68-74, 74-80, 80-86, 86-92\nЦена: 250 000 сум",
+  "prices": [
+   250000
+  ],
+  "kind": "thumb",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5114_v0.jpg",
+  "post": "https://t.me/Caramelluz/5114",
+  "date": "2026-12-22",
+  "text": "Двойка😍\nРазмеры: 62-68, 68-74, 74-80, 80-86, 86-92\nЦена: 250 000 сум",
+  "prices": [
+   250000
+  ],
+  "kind": "thumb",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5113_0.jpg",
+  "post": "https://t.me/Caramelluz/5113",
+  "date": "2026-12-22",
+  "text": "Идеальный вариант для вашего малыша ✨\nМягкие, качественные и очень комфортные\nПодойдут на каждый день 👌\n\nПишите в директ 📩",
+  "prices": [],
+  "kind": "frame",
+  "score": -1.0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5113_1.jpg",
+  "post": "https://t.me/Caramelluz/5113",
+  "date": "2026-12-22",
+  "text": "Идеальный вариант для вашего малыша ✨\nМягкие, качественные и очень комфортные\nПодойдут на каждый день 👌\n\nПишите в директ 📩",
+  "prices": [],
+  "kind": "frame",
+  "score": -4.8,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5112_0.jpg",
+  "post": "https://t.me/Caramelluz/5112",
+  "date": "2026-12-22",
+  "text": "Мягкие, удобные и качественные вещи для самых маленьких 🤩",
+  "prices": [],
+  "kind": "frame",
+  "score": 5.1,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5112_1.jpg",
+  "post": "https://t.me/Caramelluz/5112",
+  "date": "2026-12-22",
+  "text": "Мягкие, удобные и качественные вещи для самых маленьких 🤩",
+  "prices": [],
+  "kind": "frame",
+  "score": 0.0,
+  "kids": false
+ },
+ {
   "src": "assets/tg/f_5110_0.jpg",
   "post": "https://t.me/Caramelluz/5110",
   "date": "2026-12-21",
@@ -1007,18 +1071,6 @@ window.TG_PHOTOS = [
   "kids": false
  },
  {
-  "src": "assets/tg/4884_v0.jpg",
-  "post": "https://t.me/Caramelluz/4884",
-  "date": "2026-10-22",
-  "text": "Для активных малышей 💙\nСтильные и удобные комплекты 🍂\n\nРазмеры: 3-6, 6-9, 9-12, 12-18\nЦена: 520 000 сум",
-  "prices": [
-   520000
-  ],
-  "kind": "thumb",
-  "score": 0,
-  "kids": false
- },
- {
   "src": "assets/tg/f_4883_0.jpg",
   "post": "https://t.me/Caramelluz/4883",
   "date": "2026-10-20",
@@ -1040,18 +1092,6 @@ window.TG_PHOTOS = [
   ],
   "kind": "frame",
   "score": -14.1,
-  "kids": false
- },
- {
-  "src": "assets/tg/4883_v0.jpg",
-  "post": "https://t.me/Caramelluz/4883",
-  "date": "2026-10-20",
-  "text": "Уютный образ для мальчиков 🥰\n\nВ комплект входят вязаный комбинезон с капюшоном и базовый комбинезон, который надевается под него ✨\n\n📏 Размеры: 0–1,1–3, 3-6\n💰 Цена: 560 000 сум\n\nДля заказа пишите в Direct 📩",
-  "prices": [
-   560000
-  ],
-  "kind": "thumb",
-  "score": 0,
   "kids": false
  },
  {
@@ -1240,56 +1280,6 @@ window.TG_PHOTOS = [
   ],
   "kind": "frame",
   "score": -22.7,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4842_0.jpg",
-  "post": "https://t.me/Caramelluz/4842",
-  "date": "2026-10-07",
-  "text": "Комбинезон \nРазмеры: 56-62, 62-68, 68-74\nЦена: 480 000сум",
-  "prices": [
-   480000
-  ],
-  "kind": "frame",
-  "score": -9.8,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4842_1.jpg",
-  "post": "https://t.me/Caramelluz/4842",
-  "date": "2026-10-07",
-  "text": "Комбинезон \nРазмеры: 56-62, 62-68, 68-74\nЦена: 480 000сум",
-  "prices": [
-   480000
-  ],
-  "kind": "frame",
-  "score": -15.8,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4841_0.jpg",
-  "post": "https://t.me/Caramelluz/4841",
-  "date": "2026-10-07",
-  "text": "Нежный и тёплый комплект для выписки из роддома ♥️\n\nВязаный плед — 395 000 сум\nКомплект: вязаный комбинезон, базовый комбинезон(или боди) и шапочка\nЦена:  460 000 сум\n Размер: 0–1 месяц\n\nДля заказа и подробной информации пишите в Direct 📩\nДоставка по всему Узбекистану 🚚",
-  "prices": [
-   395000,
-   460000
-  ],
-  "kind": "frame",
-  "score": -14.2,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4841_1.jpg",
-  "post": "https://t.me/Caramelluz/4841",
-  "date": "2026-10-07",
-  "text": "Нежный и тёплый комплект для выписки из роддома ♥️\n\nВязаный плед — 395 000 сум\nКомплект: вязаный комбинезон, базовый комбинезон(или боди) и шапочка\nЦена:  460 000 сум\n Размер: 0–1 месяц\n\nДля заказа и подробной информации пишите в Direct 📩\nДоставка по всему Узбекистану 🚚",
-  "prices": [
-   395000,
-   460000
-  ],
-  "kind": "frame",
-  "score": -22.5,
   "kids": false
  },
  {
@@ -2815,6 +2805,20 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5113.720.mp4",
+  "post": "https://t.me/Caramelluz/5113",
+  "date": "2026-12-22",
+  "text": "Идеальный вариант для вашего малыша ✨\nМягкие, качественные и очень комфортные\nПодойдут на каждый день 👌\n\nПишите в директ 📩",
+  "poster": "assets/tg/f_5113_0.jpg"
+ },
+ {
+  "src": "assets/reels/5112.720.mp4",
+  "post": "https://t.me/Caramelluz/5112",
+  "date": "2026-12-22",
+  "text": "Мягкие, удобные и качественные вещи для самых маленьких 🤩",
+  "poster": "assets/tg/f_5112_0.jpg"
+ },
+ {
   "src": "assets/reels/5110.720.mp4",
   "post": "https://t.me/Caramelluz/5110",
   "date": "2026-12-21",
@@ -2848,20 +2852,6 @@ window.TG_REELS = [
   "date": "2026-12-18",
   "text": "И в нашем филиале в ТРЦ Riviera Mall тоже действуют мега скидки от 10% до 40%! ❤\n\nЖдём вас в Caramell😍",
   "poster": "assets/tg/f_5102_0.jpg"
- },
- {
-  "src": "assets/reels/5100.720.mp4",
-  "post": "https://t.me/Caramelluz/5100",
-  "date": "2026-12-17",
-  "text": "MEGA ÇEGIRMALAR ❤️\n\nFaqat 18, 19 va 20-dekabr kunlari BARÇA mahsulotlarga 10% dan 40% gaça çegirmalar!",
-  "poster": "assets/tg/f_5100_0.jpg"
- },
- {
-  "src": "assets/reels/5096.720.mp4",
-  "post": "https://t.me/Caramelluz/5096",
-  "date": "2026-12-16",
-  "text": "Праздничные платья, в которых ваша девочка будет выглядеть по-особенному🥰♥️",
-  "poster": "assets/tg/f_5096_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
