@@ -1,6 +1,46 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/f_5119_0.jpg",
+  "post": "https://t.me/Caramelluz/5119",
+  "date": "2026-12-22",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии своих деток и становитесь частью Caramell Awards 2026! ❤️",
+  "prices": [],
+  "kind": "frame",
+  "score": -10.2,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5119_1.jpg",
+  "post": "https://t.me/Caramelluz/5119",
+  "date": "2026-12-22",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии своих деток и становитесь частью Caramell Awards 2026! ❤️",
+  "prices": [],
+  "kind": "frame",
+  "score": -10.9,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5117_0.jpg",
+  "post": "https://t.me/Caramelluz/5117",
+  "date": "2026-12-22",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии своих деток и становитесь частью Caramell Awards 2026! ❤️",
+  "prices": [],
+  "kind": "frame",
+  "score": -11.1,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5117_1.jpg",
+  "post": "https://t.me/Caramelluz/5117",
+  "date": "2026-12-22",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии своих деток и становитесь частью Caramell Awards 2026! ❤️",
+  "prices": [],
+  "kind": "frame",
+  "score": -11.3,
+  "kids": false
+ },
+ {
   "src": "assets/tg/5115_v0.jpg",
   "post": "https://t.me/Caramelluz/5115",
   "date": "2026-12-22",
@@ -1236,50 +1276,6 @@ window.TG_PHOTOS = [
   ],
   "kind": "frame",
   "score": -5.8,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4847_0.jpg",
-  "post": "https://t.me/Caramelluz/4847",
-  "date": "2026-10-09",
-  "text": "Красивые и удобные комплекты на каждый день. Отличный выбор для осеннего гардероба.🍂",
-  "prices": [],
-  "kind": "frame",
-  "score": -13.0,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4847_1.jpg",
-  "post": "https://t.me/Caramelluz/4847",
-  "date": "2026-10-09",
-  "text": "Красивые и удобные комплекты на каждый день. Отличный выбор для осеннего гардероба.🍂",
-  "prices": [],
-  "kind": "frame",
-  "score": -17.3,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4844_0.jpg",
-  "post": "https://t.me/Caramelluz/4844",
-  "date": "2026-10-08",
-  "text": "Тройка😍\nРазмеры: 62-68, 68-74, 74-80, 80-86\nЦена: 420 000 сум",
-  "prices": [
-   420000
-  ],
-  "kind": "frame",
-  "score": 3.4,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4844_1.jpg",
-  "post": "https://t.me/Caramelluz/4844",
-  "date": "2026-10-08",
-  "text": "Тройка😍\nРазмеры: 62-68, 68-74, 74-80, 80-86\nЦена: 420 000 сум",
-  "prices": [
-   420000
-  ],
-  "kind": "frame",
-  "score": -22.7,
   "kids": false
  },
  {
@@ -2805,6 +2801,34 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5120.720.mp4",
+  "post": "https://t.me/Caramelluz/5120",
+  "date": "2026-12-22",
+  "text": "🏆 «Caramell’dagi eng katta garderob» nominatsiyasi ❤️\n\nKichkintoylaringiz uchun tanlangan ajoyib obrazlarni ko‘rib, juda xursandmiz! 🥰 Bizni tanlaganingiz va ishonchingiz uchun rahmat!\n\nSiz ham konkursimizda ishtirok etm",
+  "poster": ""
+ },
+ {
+  "src": "assets/reels/5119.720.mp4",
+  "post": "https://t.me/Caramelluz/5119",
+  "date": "2026-12-22",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии ",
+  "poster": "assets/tg/f_5119_0.jpg"
+ },
+ {
+  "src": "assets/reels/5118.720.mp4",
+  "post": "https://t.me/Caramelluz/5118",
+  "date": "2026-12-22",
+  "text": "🏆 «Caramell’dagi eng katta garderob» nominatsiyasi ❤️\n\nKichkintoylaringiz uchun tanlangan ajoyib obrazlarni ko‘rib, juda xursandmiz! 🥰 Bizni tanlaganingiz va ishonchingiz uchun rahmat!\n\nSiz ham konkursimizda ishtirok etm",
+  "poster": ""
+ },
+ {
+  "src": "assets/reels/5117.720.mp4",
+  "post": "https://t.me/Caramelluz/5117",
+  "date": "2026-12-22",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии ",
+  "poster": "assets/tg/f_5117_0.jpg"
+ },
+ {
   "src": "assets/reels/5113.720.mp4",
   "post": "https://t.me/Caramelluz/5113",
   "date": "2026-12-22",
@@ -2824,34 +2848,6 @@ window.TG_REELS = [
   "date": "2026-12-21",
   "text": "Стильные и удобные комплекты с начёсом подарят тепло и комфорт в прохладные дни ❄️\n\nЦена: 360 000 сум \nРазмеры: 2, 3 и 4 года.",
   "poster": "assets/tg/f_5110_0.jpg"
- },
- {
-  "src": "assets/reels/5106.720.mp4",
-  "post": "https://t.me/Caramelluz/5106",
-  "date": "2026-12-18",
-  "text": "❤️ Ждём вас во всех филиалах Caramell!\n\n📍 Адрес: Яккасарайский район, улица Нукус, дом 15Б\n🕐 с 10:00 до 20:00\n\n📍Адрес: ТРЦ Chimgan,\nМирзо-Улугбекский район, улица Темура Малика, дом 3А, г. Ташкент\n🕘 Режим работы: с 10:00",
-  "poster": ""
- },
- {
-  "src": "assets/reels/5104.720.mp4",
-  "post": "https://t.me/Caramelluz/5104",
-  "date": "2026-12-18",
-  "text": "",
-  "poster": "assets/tg/f_5104_0.jpg"
- },
- {
-  "src": "assets/reels/5103.720.mp4",
-  "post": "https://t.me/Caramelluz/5103",
-  "date": "2026-12-18",
-  "text": "",
-  "poster": "assets/tg/f_5103_0.jpg"
- },
- {
-  "src": "assets/reels/5102.720.mp4",
-  "post": "https://t.me/Caramelluz/5102",
-  "date": "2026-12-18",
-  "text": "И в нашем филиале в ТРЦ Riviera Mall тоже действуют мега скидки от 10% до 40%! ❤\n\nЖдём вас в Caramell😍",
-  "poster": "assets/tg/f_5102_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
