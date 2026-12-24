@@ -1,6 +1,50 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/f_5128_0.jpg",
+  "post": "https://t.me/Caramelluz/5128",
+  "date": "2026-12-24",
+  "text": "🏆 2026-YILNING ENG YAXSHI KONSULTANTI\n\nYil davomida mijozlarimizga mehr, e’tibor va samimiyat bilan xizmat ko‘rsatgan konsultantlarimiz orasidan yilning eng yaxshisini birgalikda tanlaymiz! ❤️\n\nEndi navbat sizda! 🥰\n\n❤️ O‘zingiz qo‘llab-quvvatlayotgan konsultantning ismini kommentariyada yozib qoldiring!\n\n🏆 Eng ko‘p ovoz to‘plagan konsultant 2026-yilning eng yaxshi konsultanti deb topiladi!\n\nSizning ovozingiz biz uchun muhim! ❤️\n\n⸻\n\n🏆 ЛУЧШИЙ КОНСУЛЬТАНТ 2026 ГОДА\n\nСреди наших консультантов, которые на протяжении всего года дарили покупателям внимание, заботу и искренние улыбки, мы выбираем лучш",
+  "prices": [],
+  "kind": "frame",
+  "score": -22.3,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5128_1.jpg",
+  "post": "https://t.me/Caramelluz/5128",
+  "date": "2026-12-24",
+  "text": "🏆 2026-YILNING ENG YAXSHI KONSULTANTI\n\nYil davomida mijozlarimizga mehr, e’tibor va samimiyat bilan xizmat ko‘rsatgan konsultantlarimiz orasidan yilning eng yaxshisini birgalikda tanlaymiz! ❤️\n\nEndi navbat sizda! 🥰\n\n❤️ O‘zingiz qo‘llab-quvvatlayotgan konsultantning ismini kommentariyada yozib qoldiring!\n\n🏆 Eng ko‘p ovoz to‘plagan konsultant 2026-yilning eng yaxshi konsultanti deb topiladi!\n\nSizning ovozingiz biz uchun muhim! ❤️\n\n⸻\n\n🏆 ЛУЧШИЙ КОНСУЛЬТАНТ 2026 ГОДА\n\nСреди наших консультантов, которые на протяжении всего года дарили покупателям внимание, заботу и искренние улыбки, мы выбираем лучш",
+  "prices": [],
+  "kind": "frame",
+  "score": -23.4,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5127_v0.jpg",
+  "post": "https://t.me/Caramelluz/5127",
+  "date": "2026-12-24",
+  "text": "Комбинезон🤗\n💰 Цена: 270 000 сум\n📏 Размеры: 56–62, 62–68, 68–74, 74–80\n\nЗа подробностями и заказом пишите в Direct 💌",
+  "prices": [
+   270000
+  ],
+  "kind": "thumb",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5126_v0.jpg",
+  "post": "https://t.me/Caramelluz/5126",
+  "date": "2026-12-24",
+  "text": "Комбинезон♥️\n💰 Цена: 270 000 сум\n📏 Размеры: 56–62, 62–68, 68–74, 74–80\n\nЗа подробностями и заказом пишите в Direct 💌",
+  "prices": [
+   270000
+  ],
+  "kind": "thumb",
+  "score": 0,
+  "kids": false
+ },
+ {
   "src": "assets/tg/f_5123_0.jpg",
   "post": "https://t.me/Caramelluz/5123",
   "date": "2026-12-23",
@@ -1127,30 +1171,6 @@ window.TG_PHOTOS = [
   "kids": false
  },
  {
-  "src": "assets/tg/4888_v0.jpg",
-  "post": "https://t.me/Caramelluz/4888",
-  "date": "2026-10-24",
-  "text": "Для активных малышей 💙\nСтильные и удобные комплекты 🍂\n\nРазмеры: 3-6, 6-9, 9-12, 12-18\nЦена: 540 000 сум",
-  "prices": [
-   540000
-  ],
-  "kind": "thumb",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/4886_v0.jpg",
-  "post": "https://t.me/Caramelluz/4886",
-  "date": "2026-10-23",
-  "text": "Стильные образы для мальчиков 💙\nУютные комплекты с начёсом для тёплых прогулок и повседневных приключений 🍂\n\nЦена: 380 000 \nРазмеры: 2, 3 и 4 года.",
-  "prices": [
-   380000
-  ],
-  "kind": "thumb",
-  "score": 0,
-  "kids": false
- },
- {
   "src": "assets/tg/f_4883_0.jpg",
   "post": "https://t.me/Caramelluz/4883",
   "date": "2026-10-20",
@@ -1256,30 +1276,6 @@ window.TG_PHOTOS = [
   "prices": [],
   "kind": "frame",
   "score": 6.4,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4858_0.jpg",
-  "post": "https://t.me/Caramelluz/4858",
-  "date": "2026-10-12",
-  "text": "Двойка♥️\nРазмеры: 2, 3, 4 года\nЦена: 380 000 сум",
-  "prices": [
-   380000
-  ],
-  "kind": "frame",
-  "score": -0.2,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4858_1.jpg",
-  "post": "https://t.me/Caramelluz/4858",
-  "date": "2026-10-12",
-  "text": "Двойка♥️\nРазмеры: 2, 3, 4 года\nЦена: 380 000 сум",
-  "prices": [
-   380000
-  ],
-  "kind": "frame",
-  "score": -2.8,
   "kids": false
  },
  {
@@ -2805,6 +2801,13 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5128.720.mp4",
+  "post": "https://t.me/Caramelluz/5128",
+  "date": "2026-12-24",
+  "text": "🏆 2026-YILNING ENG YAXSHI KONSULTANTI\n\nYil davomida mijozlarimizga mehr, e’tibor va samimiyat bilan xizmat ko‘rsatgan konsultantlarimiz orasidan yilning eng yaxshisini birgalikda tanlaymiz! ❤️\n\nEndi navbat sizda! 🥰\n\n❤️ O",
+  "poster": "assets/tg/f_5128_0.jpg"
+ },
+ {
   "src": "assets/reels/5124.720.mp4",
   "post": "https://t.me/Caramelluz/5124",
   "date": "2026-12-23",
@@ -2845,13 +2848,6 @@ window.TG_REELS = [
   "date": "2026-12-22",
   "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии ",
   "poster": "assets/tg/f_5119_0.jpg"
- },
- {
-  "src": "assets/reels/5118.720.mp4",
-  "post": "https://t.me/Caramelluz/5118",
-  "date": "2026-12-22",
-  "text": "🏆 «Caramell’dagi eng katta garderob» nominatsiyasi ❤️\n\nKichkintoylaringiz uchun tanlangan ajoyib obrazlarni ko‘rib, juda xursandmiz! 🥰 Bizni tanlaganingiz va ishonchingiz uchun rahmat!\n\nSiz ham konkursimizda ishtirok etm",
-  "poster": ""
  }
 ];
 window.TG_COLLECTION = {
