@@ -2805,6 +2805,13 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5124.720.mp4",
+  "post": "https://t.me/Caramelluz/5124",
+  "date": "2026-12-23",
+  "text": "🏆 «Caramell’dagi eng katta garderob» nominatsiyasi ❤️\n\nKichkintoylaringiz uchun tanlangan ajoyib obrazlarni ko‘rib, juda xursandmiz! 🥰 Bizni tanlaganingiz va ishonchingiz uchun rahmat!\n\nSiz ham konkursimizda ishtirok etm",
+  "poster": ""
+ },
+ {
   "src": "assets/reels/5123.720.mp4",
   "post": "https://t.me/Caramelluz/5123",
   "date": "2026-12-23",
@@ -2845,13 +2852,6 @@ window.TG_REELS = [
   "date": "2026-12-22",
   "text": "🏆 «Caramell’dagi eng katta garderob» nominatsiyasi ❤️\n\nKichkintoylaringiz uchun tanlangan ajoyib obrazlarni ko‘rib, juda xursandmiz! 🥰 Bizni tanlaganingiz va ishonchingiz uchun rahmat!\n\nSiz ham konkursimizda ishtirok etm",
   "poster": ""
- },
- {
-  "src": "assets/reels/5117.720.mp4",
-  "post": "https://t.me/Caramelluz/5117",
-  "date": "2026-12-22",
-  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии ",
-  "poster": "assets/tg/f_5117_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
