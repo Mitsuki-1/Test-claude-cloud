@@ -1,6 +1,66 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/f_5138_0.jpg",
+  "post": "https://t.me/Caramelluz/5138",
+  "date": "2026-12-25",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии своих деток и становитесь частью Caramell Awards 2026! ❤️",
+  "prices": [],
+  "kind": "frame",
+  "score": -7.8,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5138_1.jpg",
+  "post": "https://t.me/Caramelluz/5138",
+  "date": "2026-12-25",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии своих деток и становитесь частью Caramell Awards 2026! ❤️",
+  "prices": [],
+  "kind": "frame",
+  "score": -9.8,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5136_0.jpg",
+  "post": "https://t.me/Caramelluz/5136",
+  "date": "2026-12-25",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии своих деток и становитесь частью Caramell Awards 2026! ❤️",
+  "prices": [],
+  "kind": "frame",
+  "score": -11.5,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5136_1.jpg",
+  "post": "https://t.me/Caramelluz/5136",
+  "date": "2026-12-25",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии своих деток и становитесь частью Caramell Awards 2026! ❤️",
+  "prices": [],
+  "kind": "frame",
+  "score": -11.7,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5135_0.jpg",
+  "post": "https://t.me/Caramelluz/5135",
+  "date": "2026-12-25",
+  "text": "",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5134_0.jpg",
+  "post": "https://t.me/Caramelluz/5134",
+  "date": "2026-12-25",
+  "text": "",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
   "src": "assets/tg/f_5128_0.jpg",
   "post": "https://t.me/Caramelluz/5128",
   "date": "2026-12-24",
@@ -947,30 +1007,6 @@ window.TG_PHOTOS = [
   "kids": false
  },
  {
-  "src": "assets/tg/5023_0.jpg",
-  "post": "https://t.me/Caramelluz/5023",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  290.000 сум\nАртикль: USB2760\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   290000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5022_0.jpg",
-  "post": "https://t.me/Caramelluz/5022",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  300.000 сум\nАртикль: USB2765\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   300000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
   "src": "assets/tg/f_4935_0.jpg",
   "post": "https://t.me/Caramelluz/4935",
   "date": "2026-11-19",
@@ -1236,46 +1272,6 @@ window.TG_PHOTOS = [
   "prices": [],
   "kind": "frame",
   "score": -10.1,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4861_0.jpg",
-  "post": "https://t.me/Caramelluz/4861",
-  "date": "2026-10-12",
-  "text": "Для активных малышей 💙\nСтильные и удобные комплекты с начёсом подарят тепло и комфорт в прохладные дни 🍂\n\nРазмеры: 2, 3 и 4 года.",
-  "prices": [],
-  "kind": "frame",
-  "score": 6.9,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4861_1.jpg",
-  "post": "https://t.me/Caramelluz/4861",
-  "date": "2026-10-12",
-  "text": "Для активных малышей 💙\nСтильные и удобные комплекты с начёсом подарят тепло и комфорт в прохладные дни 🍂\n\nРазмеры: 2, 3 и 4 года.",
-  "prices": [],
-  "kind": "frame",
-  "score": 4.3,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4859_0.jpg",
-  "post": "https://t.me/Caramelluz/4859",
-  "date": "2026-10-12",
-  "text": "Красивые образы для девочек 🎀\nУютные комплекты с начёсом для тёплых и стильных прогулок 🤍\n\nРазмеры: 2, 3 и 4 года.",
-  "prices": [],
-  "kind": "frame",
-  "score": 10.9,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_4859_1.jpg",
-  "post": "https://t.me/Caramelluz/4859",
-  "date": "2026-10-12",
-  "text": "Красивые образы для девочек 🎀\nУютные комплекты с начёсом для тёплых и стильных прогулок 🤍\n\nРазмеры: 2, 3 и 4 года.",
-  "prices": [],
-  "kind": "frame",
-  "score": 6.4,
   "kids": false
  },
  {
@@ -2801,6 +2797,27 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5138.720.mp4",
+  "post": "https://t.me/Caramelluz/5138",
+  "date": "2026-12-25",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии ",
+  "poster": "assets/tg/f_5138_0.jpg"
+ },
+ {
+  "src": "assets/reels/5137.720.mp4",
+  "post": "https://t.me/Caramelluz/5137",
+  "date": "2026-12-25",
+  "text": "🏆 «Caramell’dagi eng katta garderob» nominatsiyasi ❤️\n\nKichkintoylaringiz uchun tanlangan ajoyib obrazlarni ko‘rib, juda xursandmiz! 🥰 Bizni tanlaganingiz va ishonchingiz uchun rahmat!\n\nSiz ham konkursimizda ishtirok etm",
+  "poster": ""
+ },
+ {
+  "src": "assets/reels/5136.720.mp4",
+  "post": "https://t.me/Caramelluz/5136",
+  "date": "2026-12-25",
+  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии ",
+  "poster": "assets/tg/f_5136_0.jpg"
+ },
+ {
   "src": "assets/reels/5128.720.mp4",
   "post": "https://t.me/Caramelluz/5128",
   "date": "2026-12-24",
@@ -2827,27 +2844,6 @@ window.TG_REELS = [
   "date": "2026-12-23",
   "text": "🏆 «Caramell’dagi eng katta garderob» nominatsiyasi ❤️\n\nKichkintoylaringiz uchun tanlangan ajoyib obrazlarni ko‘rib, juda xursandmiz! 🥰 Bizni tanlaganingiz va ishonchingiz uchun rahmat!\n\nSiz ham konkursimizda ishtirok etm",
   "poster": ""
- },
- {
-  "src": "assets/reels/5121.720.mp4",
-  "post": "https://t.me/Caramelluz/5121",
-  "date": "2026-12-23",
-  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии ",
-  "poster": "assets/tg/f_5121_0.jpg"
- },
- {
-  "src": "assets/reels/5120.720.mp4",
-  "post": "https://t.me/Caramelluz/5120",
-  "date": "2026-12-22",
-  "text": "🏆 «Caramell’dagi eng katta garderob» nominatsiyasi ❤️\n\nKichkintoylaringiz uchun tanlangan ajoyib obrazlarni ko‘rib, juda xursandmiz! 🥰 Bizni tanlaganingiz va ishonchingiz uchun rahmat!\n\nSiz ham konkursimizda ishtirok etm",
-  "poster": ""
- },
- {
-  "src": "assets/reels/5119.720.mp4",
-  "post": "https://t.me/Caramelluz/5119",
-  "date": "2026-12-22",
-  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии ",
-  "poster": "assets/tg/f_5119_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
