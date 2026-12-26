@@ -1,23 +1,313 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
-  "src": "assets/tg/5184_0.jpg",
-  "post": "https://t.me/Caramelluz/5184",
+  "src": "assets/tg/5218_0.jpg",
+  "post": "https://t.me/Caramelluz/5218",
   "date": "2026-12-26",
-  "text": "",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 136❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 136❤",
   "prices": [],
   "kind": "photo",
   "score": 0,
   "kids": false
  },
  {
-  "src": "assets/tg/5183_0.jpg",
-  "post": "https://t.me/Caramelluz/5183",
+  "src": "assets/tg/5217_0.jpg",
+  "post": "https://t.me/Caramelluz/5217",
   "date": "2026-12-26",
-  "text": "",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 16❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 16❤",
   "prices": [],
   "kind": "photo",
   "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5216_0.jpg",
+  "post": "https://t.me/Caramelluz/5216",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 12❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 12❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5215_0.jpg",
+  "post": "https://t.me/Caramelluz/5215",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 32❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 32❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5214_0.jpg",
+  "post": "https://t.me/Caramelluz/5214",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 28❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 28❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5213_0.jpg",
+  "post": "https://t.me/Caramelluz/5213",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 19❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 19❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5212_0.jpg",
+  "post": "https://t.me/Caramelluz/5212",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 21❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 21❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5211_0.jpg",
+  "post": "https://t.me/Caramelluz/5211",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 25❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 25❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5210_0.jpg",
+  "post": "https://t.me/Caramelluz/5210",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 28❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 28❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5209_0.jpg",
+  "post": "https://t.me/Caramelluz/5209",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 60❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 60❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5208_0.jpg",
+  "post": "https://t.me/Caramelluz/5208",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 62❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 62❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5207_0.jpg",
+  "post": "https://t.me/Caramelluz/5207",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 50❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 50❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5206_0.jpg",
+  "post": "https://t.me/Caramelluz/5206",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 204❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 204❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5205_0.jpg",
+  "post": "https://t.me/Caramelluz/5205",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 42❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 42❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5204_0.jpg",
+  "post": "https://t.me/Caramelluz/5204",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 115❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 115❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5203_0.jpg",
+  "post": "https://t.me/Caramelluz/5203",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 193❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 193❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5202_0.jpg",
+  "post": "https://t.me/Caramelluz/5202",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 36❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 36❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5201_0.jpg",
+  "post": "https://t.me/Caramelluz/5201",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 24❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 24❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5200_0.jpg",
+  "post": "https://t.me/Caramelluz/5200",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 28❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 28❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5199_0.jpg",
+  "post": "https://t.me/Caramelluz/5199",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 51❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 51❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5198_0.jpg",
+  "post": "https://t.me/Caramelluz/5198",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 55❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 55❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5197_0.jpg",
+  "post": "https://t.me/Caramelluz/5197",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 58❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 58❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5196_0.jpg",
+  "post": "https://t.me/Caramelluz/5196",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 41❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 41❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5195_0.jpg",
+  "post": "https://t.me/Caramelluz/5195",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 26❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 26❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5189_0.jpg",
+  "post": "https://t.me/Caramelluz/5189",
+  "date": "2026-12-26",
+  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
+  "prices": [],
+  "kind": "frame",
+  "score": -12.4,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5189_1.jpg",
+  "post": "https://t.me/Caramelluz/5189",
+  "date": "2026-12-26",
+  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
+  "prices": [],
+  "kind": "frame",
+  "score": -12.4,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5188_0.jpg",
+  "post": "https://t.me/Caramelluz/5188",
+  "date": "2026-12-26",
+  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
+  "prices": [],
+  "kind": "frame",
+  "score": -17.0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5187_0.jpg",
+  "post": "https://t.me/Caramelluz/5187",
+  "date": "2026-12-26",
+  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
+  "prices": [],
+  "kind": "frame",
+  "score": -16.3,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5187_1.jpg",
+  "post": "https://t.me/Caramelluz/5187",
+  "date": "2026-12-26",
+  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
+  "prices": [],
+  "kind": "frame",
+  "score": -16.4,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5186_0.jpg",
+  "post": "https://t.me/Caramelluz/5186",
+  "date": "2026-12-26",
+  "text": "Aziz xaridorlarimiz! \n\nEng ko‘p like to‘plagan ishtirokchi g‘olib bo‘ladi! ❤️\n\nEslatib o‘tamiz, like’lar 26-dekabr kuni soat 21:00 gacha qabul qilinadi.\n\nBarchaga omad tilaymiz!",
+  "prices": [],
+  "kind": "frame",
+  "score": -4.5,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/f_5185_0.jpg",
+  "post": "https://t.me/Caramelluz/5185",
+  "date": "2026-12-26",
+  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
+  "prices": [],
+  "kind": "frame",
+  "score": -19.1,
   "kids": false
  },
  {
@@ -28,16 +318,6 @@ window.TG_PHOTOS = [
   "prices": [],
   "kind": "frame",
   "score": -12.8,
-  "kids": false
- },
- {
-  "src": "assets/tg/5181_0.jpg",
-  "post": "https://t.me/Caramelluz/5181",
-  "date": "2026-12-26",
-  "text": "",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
   "kids": false
  },
  {
@@ -411,46 +691,6 @@ window.TG_PHOTOS = [
   "kids": false
  },
  {
-  "src": "assets/tg/5156_0.jpg",
-  "post": "https://t.me/Caramelluz/5156",
-  "date": "2026-12-26",
-  "text": "",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5154_0.jpg",
-  "post": "https://t.me/Caramelluz/5154",
-  "date": "2026-12-26",
-  "text": "",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5152_0.jpg",
-  "post": "https://t.me/Caramelluz/5152",
-  "date": "2026-12-26",
-  "text": "",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5152_1.jpg",
-  "post": "https://t.me/Caramelluz/5152",
-  "date": "2026-12-26",
-  "text": "",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
   "src": "assets/tg/f_5151_0.jpg",
   "post": "https://t.me/Caramelluz/5151",
   "date": "2026-12-26",
@@ -468,26 +708,6 @@ window.TG_PHOTOS = [
   "prices": [],
   "kind": "frame",
   "score": -17.7,
-  "kids": false
- },
- {
-  "src": "assets/tg/5150_0.jpg",
-  "post": "https://t.me/Caramelluz/5150",
-  "date": "2026-12-25",
-  "text": "",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5149_0.jpg",
-  "post": "https://t.me/Caramelluz/5149",
-  "date": "2026-12-25",
-  "text": "",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
   "kids": false
  },
  {
@@ -611,26 +831,6 @@ window.TG_PHOTOS = [
   "kids": false
  },
  {
-  "src": "assets/tg/5135_0.jpg",
-  "post": "https://t.me/Caramelluz/5135",
-  "date": "2026-12-25",
-  "text": "",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5134_0.jpg",
-  "post": "https://t.me/Caramelluz/5134",
-  "date": "2026-12-25",
-  "text": "",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
   "src": "assets/tg/f_5128_0.jpg",
   "post": "https://t.me/Caramelluz/5128",
   "date": "2026-12-24",
@@ -735,26 +935,6 @@ window.TG_PHOTOS = [
   "kids": false
  },
  {
-  "src": "assets/tg/f_5117_0.jpg",
-  "post": "https://t.me/Caramelluz/5117",
-  "date": "2026-12-22",
-  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии своих деток и становитесь частью Caramell Awards 2026! ❤️",
-  "prices": [],
-  "kind": "frame",
-  "score": -11.1,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_5117_1.jpg",
-  "post": "https://t.me/Caramelluz/5117",
-  "date": "2026-12-22",
-  "text": "🏆 Номинация «Самый большой гардероб в Caramell» ❤️\n\nСмотрите, какие красивые образы вы присылаете нам! 🥰 Спасибо, что выбираете Caramell для своих малышей!\n\nХотите тоже принять участие в конкурсе? Отправляйте фотографии своих деток и становитесь частью Caramell Awards 2026! ❤️",
-  "prices": [],
-  "kind": "frame",
-  "score": -11.3,
-  "kids": false
- },
- {
   "src": "assets/tg/5115_v0.jpg",
   "post": "https://t.me/Caramelluz/5115",
   "date": "2026-12-22",
@@ -779,70 +959,6 @@ window.TG_PHOTOS = [
   "kids": false
  },
  {
-  "src": "assets/tg/f_5113_0.jpg",
-  "post": "https://t.me/Caramelluz/5113",
-  "date": "2026-12-22",
-  "text": "Идеальный вариант для вашего малыша ✨\nМягкие, качественные и очень комфортные\nПодойдут на каждый день 👌\n\nПишите в директ 📩",
-  "prices": [],
-  "kind": "frame",
-  "score": -1.0,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_5113_1.jpg",
-  "post": "https://t.me/Caramelluz/5113",
-  "date": "2026-12-22",
-  "text": "Идеальный вариант для вашего малыша ✨\nМягкие, качественные и очень комфортные\nПодойдут на каждый день 👌\n\nПишите в директ 📩",
-  "prices": [],
-  "kind": "frame",
-  "score": -4.8,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_5112_0.jpg",
-  "post": "https://t.me/Caramelluz/5112",
-  "date": "2026-12-22",
-  "text": "Мягкие, удобные и качественные вещи для самых маленьких 🤩",
-  "prices": [],
-  "kind": "frame",
-  "score": 5.1,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_5112_1.jpg",
-  "post": "https://t.me/Caramelluz/5112",
-  "date": "2026-12-22",
-  "text": "Мягкие, удобные и качественные вещи для самых маленьких 🤩",
-  "prices": [],
-  "kind": "frame",
-  "score": 0.0,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_5110_0.jpg",
-  "post": "https://t.me/Caramelluz/5110",
-  "date": "2026-12-21",
-  "text": "Стильные и удобные комплекты с начёсом подарят тепло и комфорт в прохладные дни ❄️\n\nЦена: 360 000 сум \nРазмеры: 2, 3 и 4 года.",
-  "prices": [
-   360000
-  ],
-  "kind": "frame",
-  "score": 32.0,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_5110_1.jpg",
-  "post": "https://t.me/Caramelluz/5110",
-  "date": "2026-12-21",
-  "text": "Стильные и удобные комплекты с начёсом подарят тепло и комфорт в прохладные дни ❄️\n\nЦена: 360 000 сум \nРазмеры: 2, 3 и 4 года.",
-  "prices": [
-   360000
-  ],
-  "kind": "frame",
-  "score": 28.3,
-  "kids": false
- },
- {
   "src": "assets/tg/5110_v0.jpg",
   "post": "https://t.me/Caramelluz/5110",
   "date": "2026-12-21",
@@ -852,26 +968,6 @@ window.TG_PHOTOS = [
   ],
   "kind": "thumb",
   "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_5104_0.jpg",
-  "post": "https://t.me/Caramelluz/5104",
-  "date": "2026-12-18",
-  "text": "",
-  "prices": [],
-  "kind": "frame",
-  "score": -35.8,
-  "kids": false
- },
- {
-  "src": "assets/tg/f_5104_1.jpg",
-  "post": "https://t.me/Caramelluz/5104",
-  "date": "2026-12-18",
-  "text": "",
-  "prices": [],
-  "kind": "frame",
-  "score": -37.0,
   "kids": false
  },
  {
@@ -995,26 +1091,6 @@ window.TG_PHOTOS = [
   "kids": false
  },
  {
-  "src": "assets/tg/5067_0.jpg",
-  "post": "https://t.me/Caramelluz/5067",
-  "date": "2026-12-09",
-  "text": "Прекрасный выбор для фотосессии! 📸😍",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5062_0.jpg",
-  "post": "https://t.me/Caramelluz/5062",
-  "date": "2026-12-07",
-  "text": "🎁 Теперь новогодние подарки в Caramell можно приобрести в таких красивых праздничных пакетах! ✨\n\nДарите близким не только подарки, но и особенное настроение! 🤍",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
   "src": "assets/tg/5060_v0.jpg",
   "post": "https://t.me/Caramelluz/5060",
   "date": "2026-12-06",
@@ -1023,136 +1099,6 @@ window.TG_PHOTOS = [
    490000
   ],
   "kind": "thumb",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5044_0.jpg",
-  "post": "https://t.me/Caramelluz/5044",
-  "date": "2026-11-24",
-  "text": "Да-да, вы всё правильно поняли! 😍\n\nДаже самые красивые и любимые модели участвуют в акции!\n\n−30% НА ВЕСЬ АССОРТИМЕНТ!",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5042_0.jpg",
-  "post": "https://t.me/Caramelluz/5042",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  620.000 сум\nАртикль: USB3209\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   620000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5041_0.jpg",
-  "post": "https://t.me/Caramelluz/5041",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  565.000 сум\nАртикль: USB3214\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   565000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5040_0.jpg",
-  "post": "https://t.me/Caramelluz/5040",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  450.000 сум\nАртикль: USB3228\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   450000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5039_0.jpg",
-  "post": "https://t.me/Caramelluz/5039",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  470.000 сум\nАртикль: USB3215\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   470000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5038_0.jpg",
-  "post": "https://t.me/Caramelluz/5038",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  420.000 сум\nАртикль: USB3232\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   420000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5037_0.jpg",
-  "post": "https://t.me/Caramelluz/5037",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  260.000 сум\nАртикль: USB3253\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   260000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5036_0.jpg",
-  "post": "https://t.me/Caramelluz/5036",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  450.000 сум\nАртикль: USB3212\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   450000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5035_0.jpg",
-  "post": "https://t.me/Caramelluz/5035",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  450.000 сум\nАртикль: USB3213\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   450000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5034_0.jpg",
-  "post": "https://t.me/Caramelluz/5034",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  410.000 сум\nАртикль: USB3218\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   410000
-  ],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5033_0.jpg",
-  "post": "https://t.me/Caramelluz/5033",
-  "date": "2026-11-23",
-  "text": "✨ НОВИНКИ ОТ U.S. POLO ASSN. \n\nСтиль, комфорт и безупречное качество для ваших малышей! 💙\n\n👶 Размеры: от 6 месяцев до 3 лет\n💰 Цена:  450.000 сум\nАртикль: USB3227\n\n🤍 Новая коллекция уже в Caramell Uzbekistan!",
-  "prices": [
-   450000
-  ],
-  "kind": "photo",
   "score": 0,
   "kids": false
  },
@@ -2679,6 +2625,41 @@ window.TG_PHOTOS = [
 ];
 window.TG_REELS = [
  {
+  "src": "assets/reels/5189.720.mp4",
+  "post": "https://t.me/Caramelluz/5189",
+  "date": "2026-12-26",
+  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
+  "poster": "assets/tg/f_5189_0.jpg"
+ },
+ {
+  "src": "assets/reels/5188.720.mp4",
+  "post": "https://t.me/Caramelluz/5188",
+  "date": "2026-12-26",
+  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
+  "poster": "assets/tg/f_5188_0.jpg"
+ },
+ {
+  "src": "assets/reels/5187.720.mp4",
+  "post": "https://t.me/Caramelluz/5187",
+  "date": "2026-12-26",
+  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
+  "poster": "assets/tg/f_5187_0.jpg"
+ },
+ {
+  "src": "assets/reels/5186.720.mp4",
+  "post": "https://t.me/Caramelluz/5186",
+  "date": "2026-12-26",
+  "text": "Aziz xaridorlarimiz! \n\nEng ko‘p like to‘plagan ishtirokchi g‘olib bo‘ladi! ❤️\n\nEslatib o‘tamiz, like’lar 26-dekabr kuni soat 21:00 gacha qabul qilinadi.\n\nBarchaga omad tilaymiz!",
+  "poster": "assets/tg/f_5186_0.jpg"
+ },
+ {
+  "src": "assets/reels/5185.720.mp4",
+  "post": "https://t.me/Caramelluz/5185",
+  "date": "2026-12-26",
+  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
+  "poster": "assets/tg/f_5185_0.jpg"
+ },
+ {
   "src": "assets/reels/5182.720.mp4",
   "post": "https://t.me/Caramelluz/5182",
   "date": "2026-12-26",
@@ -2691,41 +2672,6 @@ window.TG_REELS = [
   "date": "2026-12-26",
   "text": "Aziz xaridorlarimiz! \n\nEng ko‘p like to‘plagan ishtirokchi g‘olib bo‘ladi! ❤️\n\nEslatib o‘tamiz, like’lar 26-dekabr kuni soat 21:00 gacha qabul qilinadi.\n\nBarchaga omad tilaymiz!",
   "poster": "assets/tg/f_5180_0.jpg"
- },
- {
-  "src": "assets/reels/5179.720.mp4",
-  "post": "https://t.me/Caramelluz/5179",
-  "date": "2026-12-26",
-  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
-  "poster": "assets/tg/f_5179_0.jpg"
- },
- {
-  "src": "assets/reels/5178.720.mp4",
-  "post": "https://t.me/Caramelluz/5178",
-  "date": "2026-12-26",
-  "text": "Aziz xaridorlarimiz! \n\nEng ko‘p like to‘plagan ishtirokchi g‘olib bo‘ladi! ❤️\n\nEslatib o‘tamiz, like’lar 26-dekabr kuni soat 21:00 gacha qabul qilinadi.\n\nBarchaga omad tilaymiz!",
-  "poster": "assets/tg/f_5178_0.jpg"
- },
- {
-  "src": "assets/reels/5177.720.mp4",
-  "post": "https://t.me/Caramelluz/5177",
-  "date": "2026-12-26",
-  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
-  "poster": "assets/tg/f_5177_0.jpg"
- },
- {
-  "src": "assets/reels/5176.720.mp4",
-  "post": "https://t.me/Caramelluz/5176",
-  "date": "2026-12-26",
-  "text": "Aziz xaridorlarimiz! \n\nEng ko‘p like to‘plagan ishtirokchi g‘olib bo‘ladi! ❤️\n\nEslatib o‘tamiz, like’lar 26-dekabr kuni soat 21:00 gacha qabul qilinadi.\n\nBarchaga omad tilaymiz!",
-  "poster": "assets/tg/f_5176_0.jpg"
- },
- {
-  "src": "assets/reels/5175.720.mp4",
-  "post": "https://t.me/Caramelluz/5175",
-  "date": "2026-12-26",
-  "text": "Дорогие наши покупатели!\n\nПобедителем станет тот, кто наберёт наибольшее количество лайков! ❤️\n\nНапоминаем, что лайки принимаются до 21:00 26 декабря.\n\nЖелаем всем удачи!",
-  "poster": "assets/tg/f_5175_0.jpg"
  }
 ];
 window.TG_COLLECTION = {
@@ -2733,6 +2679,6 @@ window.TG_COLLECTION = {
  "post": "https://t.me/Caramelluz/5076",
  "date": "2026-12-12",
  "text": "Вместе знакомимся с новой коллекцией U.S. Polo Assn.! 🤍\n\nДля ваших малышей — множество стильных новинок! 😍 Красивые комплекты для мальчиков и девочек, актуальные модели и продуманные детали.\n\nСтиль, комфорт и качество — всё это в новой коллекции U.S. Polo Assn.!\n\nПриходите выбирать любимые новинки в",
- "img": "assets/tg/5042_0.jpg",
+ "img": "",
  "video": "assets/reels/c_5076.720.mp4"
 };
