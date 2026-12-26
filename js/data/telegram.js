@@ -1,6 +1,38 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/5225_0.jpg",
+  "post": "https://t.me/Caramelluz/5225",
+  "date": "2026-12-26",
+  "text": "2-nominatsiya g‘olibining onasidan biz bilan telefon orqali bog‘lanishini so‘raymiz! \n\nПросим маму победителя во 2-й номинации связаться с нами по телефону! \n\n📞+998 97 724 94 94",
+  "prices": [
+   97724
+  ],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5223_0.jpg",
+  "post": "https://t.me/Caramelluz/5223",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 26❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 26❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
+  "src": "assets/tg/5222_0.jpg",
+  "post": "https://t.me/Caramelluz/5222",
+  "date": "2026-12-26",
+  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 77❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 77❤",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
   "src": "assets/tg/5218_0.jpg",
   "post": "https://t.me/Caramelluz/5218",
   "date": "2026-12-26",
@@ -205,36 +237,6 @@ window.TG_PHOTOS = [
   "post": "https://t.me/Caramelluz/5198",
   "date": "2026-12-26",
   "text": "Количество лайков, набранных участниками в Instagram и Telegram. 55❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 55❤",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5197_0.jpg",
-  "post": "https://t.me/Caramelluz/5197",
-  "date": "2026-12-26",
-  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 58❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 58❤",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5196_0.jpg",
-  "post": "https://t.me/Caramelluz/5196",
-  "date": "2026-12-26",
-  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 41❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 41❤",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5195_0.jpg",
-  "post": "https://t.me/Caramelluz/5195",
-  "date": "2026-12-26",
-  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 26❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 26❤",
   "prices": [],
   "kind": "photo",
   "score": 0,
