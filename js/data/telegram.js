@@ -1,6 +1,16 @@
 /* Сгенерировано scripts/sync_telegram.py из t.me/Caramelluz — не редактируйте вручную. */
 window.TG_PHOTOS = [
  {
+  "src": "assets/tg/5236_0.jpg",
+  "post": "https://t.me/Caramelluz/5236",
+  "date": "2026-12-31",
+  "text": "",
+  "prices": [],
+  "kind": "photo",
+  "score": 0,
+  "kids": false
+ },
+ {
   "src": "assets/tg/f_5235_0.jpg",
   "post": "https://t.me/Caramelluz/5235",
   "date": "2026-12-30",
@@ -247,16 +257,6 @@ window.TG_PHOTOS = [
   "post": "https://t.me/Caramelluz/5199",
   "date": "2026-12-26",
   "text": "Количество лайков, набранных участниками в Instagram и Telegram. 51❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 51❤",
-  "prices": [],
-  "kind": "photo",
-  "score": 0,
-  "kids": false
- },
- {
-  "src": "assets/tg/5198_0.jpg",
-  "post": "https://t.me/Caramelluz/5198",
-  "date": "2026-12-26",
-  "text": "Количество лайков, набранных участниками в Instagram и Telegram. 55❤️\nIshtirokchilar Instagram va Telegram’da to‘plagan like’lar soni. 55❤",
   "prices": [],
   "kind": "photo",
   "score": 0,
